@@ -3733,9 +3733,9 @@
     "label": "Open Septorhinoplasty With Turbinate Reduction And Nasal Valve Repair Lee",
     "fields": {
       "procedure-line-1": "Open septorhinoplasty, turbinate reduction and nasal valve repair",
-      "procedure-line-2": "",
+      "procedure-line-2": "possible ear cartilage graft",
       "procedure-line-3": "",
-      "site": "Nose/face",
+      "site": "Nose/face/ear",
       "side": "Bilateral",
       "conditions-line-1": "nasal obstruction secondary to septal deviation, turbinate hypertrophy, nasal valve stenosis and prior nasal bone fracture",
       "conditions-line-2": "",
@@ -3760,7 +3760,10 @@
       "nasal",
       "valve",
       "repair",
-      "lee"
+      "lee",
+      "ear",
+      "cartilage",
+      "graft"
     ]
   },
   {
